@@ -14,27 +14,6 @@ document.addEventListener('DOMContentLoaded', () => {
   const safeIdle = requestIdleCallback || (callback => setTimeout(callback, 1));
   
   safeIdle(async () => {
-    /**
-     * ライトテーマ ⇔ ダークテーマを切り替えつつ LocalStorage に保存する
-     * Terser が `const` を `let` へと短縮はできないので自前で `let` 宣言にしておく
-     */
-    let setTheme = condition => {
-      let nextTheme = condition ? 'dark' : 'light';
-      document.documentElement.dataset.theme = nextTheme;
-      try {
-        localStorage.setItem('theme', nextTheme);
-      }
-      catch { /* Do Nothing */ }
-    };
-    
-    // `window.matchMedia` を監視する
-    matchMedia('(prefers-color-scheme:dark)').onchange = event => setTheme(event.matches);
-    // テーマ切替ボタン (万が一要素がなくてもエラーにしないよう、オプショナルチェーン演算子 `?.` で繋ぐ)
-    document.querySelector('#header-link-theme>a')?.addEventListener('click', event => {
-      event.preventDefault();
-      setTheme(document.documentElement.dataset.theme === 'light');
-    });
-    
     // PV カウンタ
     try {
       let url = 'https://app.neos21.net/api/access-counter/pv';
