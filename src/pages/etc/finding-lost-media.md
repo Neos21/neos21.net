@@ -1,0 +1,179 @@
+---
+title        : 探しています！ロストメディア一覧
+created      : 2026-12-22
+last-modified: 2026-12-22
+path:
+  - /index.html Neo's World
+  - /etc/index.html Etc.
+---
+
+僕が個人的に探しているロストメディアをまとめています。*データをお持ちの方、公開されているリンクをご存知の方がいましたらぜひご連絡ください！*[メール](/about/index.html#mail)や、掲示板サイト「[The Lounge : ラウンジ](https://lounge.neos21.net)」、[Twitter @neos21net](https://x.com/neos21net) などでご連絡ください！
+
+
+## 目次
+
+
+## 動画 : KJER - Kjermatrickz Trickolutionz Beta (2004～2005年頃)
+
+僕が XMA (eXtreme Martial Arts)・MAT (Martial Arts Tricking)、今でいう Tricking というスポーツを知ったのが、KJER 氏による StreetTrickz.com というサイトだった。このサイトのことは Pya! というサイトで知った。
+
+- Archive.org : [Pya!](https://web.archive.org/web/20040507022744/http://pya.cc/key.php?tpage=1000&keywd=&ordr=hinichi)
+    - > No.4880 2004-03-20 「STREET TRICKZ」 激しく身軽です。
+
+KJER 氏のフルネームは「Mariano Kjer Guillermo」、2026年現在は `ninja.for.hire` といった SNS アカウント名で Instagram と YouTube で活動が見られる。`StreetTrickz.com` のドメインは現在 404。
+
+彼が*2004年頃*に公開した **Kjermatrickz Trickolutionz Beta** という動画に衝撃を受けて当時よく見ていたのだが、手元の HDD が壊れたか何かでデータを損失し、ネット上にも残っておらず見られなくなっている。
+
+以前 KJER 氏と、動画編集を担当した Yogarine 氏に SNS で連絡したのだが、両名とも動画ファイルを手元に持っていないと返答があった。演者と編集者当人たちがデータを持っておらず、当時ダウンロードしていた閲覧者による再アップロードに頼るしかない状態である。
+
+探している動画の詳細は以下のとおり。
+
+- Archive.org : [Kjermatrickz Trickolutionz](https://web.archive.org/web/20190802221332/http://www.angelfire.com/rnb/streettrickz/nl/movies/movies_trickolutionz.htm)
+    - Angelfire というウェブホスティングサービスに後年配置されていたと思われる、動画の説明が記載されたページの残骸
+
+> **Kjermatrickz Trickolutionz**  
+> *Length: 3:43*
+> 
+> Directed by  
+> Yogarine
+> 
+> Performed by  
+> Kjer
+> 
+> Music  
+> **Supreme Beings of Leisure - Under the Gun**
+> 
+> Camera  
+> Yogarine / Jerko
+> 
+> Produced by  
+> StreetTrickz Productions
+> 
+> The 3rd and final episode of the Kjermatrickz trilogy, Trickolutionz.  
+> Shot for the most part during training sessions at CIOS in Haarlem, Netherlands. Also contains some footage shot in Almere.
+
+BGM に [Supreme Beings of Leisure - Under The Gun](https://www.youtube.com/watch?v=IWPtqILjtLQ) が使用されていたことは公式にも書かれていた。また、動画の終盤に KJER 氏がカメラマンに向かってペットボトルを投げるおふざけシーンがあったのだが、そこで映像のバックグラウンドに [Prodigy - Smack My Bitch Up](https://www.youtube.com/watch?v=xW17jtkjvvg) がうっすら流れていたことを記憶している。
+
+- `http://www.streettrickz.com/media/streettrickz_trickolutionz.zip`
+- `http://media.yogarine.nl/movies/streettrickz_trickolutionz.zip`
+    - 当時の動画ファイルのダウンロード URL がこれらだった形跡がある。中身は `.wmv` ファイルだったはず
+- [Kjermatrickz Trickolutionz: Beta – YouTube Archive Index](https://tvaggregator.pl/youtube/video.php?id=dLb34DVzZz4)
+    - YouTube の動画 ID `dLb34DVzZz4` で探している動画が過去にアップロードされていた形跡があることが分かった
+    - [Yogarine 氏のチャンネル](https://www.youtube.com/user/yogarine)で 2007-05-29 にアップロードされており、2010-01-25 頃までは残っていたようだが現在は権利者削除されている
+
+なお、Trickolutionz Beta 以外の「Kjermatrickz」シリーズや、2003～2004年にかけて Yogarine 氏が編集した動画は以下の YouTube に現存している。
+
+- [StreetTrickz - YouTube](https://www.youtube.com/playlist?list=PL4B1BA24D04FC8657) : プレイリスト
+- [Kjermatrickz: Director's Cut](https://www.youtube.com/watch?v=gluw2ULM15E) : Kjermatrickz 1作目
+- [Kjermatrickz Retricked](https://www.youtube.com/watch?v=LPPnDg6KPd0) : Kjermatrickz 2作目
+- [Kjermatrickz Trickolutionz: Alpha](https://www.youtube.com/watch?v=hc8OY3wC9mo) : Kjermatrickz 3作目、*探している動画の予告編を兼ねる「Alpha」バージョン*
+
+> This was a little teaser video I made while I was editing Kjermatrickz Trickolutionz.  
+> After the final version of Trickolutionz got lost, I lost all of my material in a hard drive crash and the only version of Trickolutionz that survived was the crappy Beta version, I kinda prefer to show people this version of Trickolutionz.
+
+- [Kollaborationz](https://www.youtube.com/watch?v=vWtI63og5GE) : Kjermatrickz シリーズと同時期に作られた作品
+    - ジャッキー・チェンの映画「Who Am I?」に登場した、足技が得意な悪役を演じた Ron Smoorenburg 氏が映っている
+
+1分ちょうどの Alpha 版のあと、2004年6月以降～2005年2月以前の間に Beta 版が製作・公開されるが、当初はもう少し編集を続けて「Final Version」を作ろうとしていたようである。しかし Yogarine 氏のハードディスクが故障して撮影データが消失してしまったため、残っていた Beta 版を公開して製作を終了したようである。
+
+- Archive.org : 2004-04-07 [StreetTrickz News](https://web.archive.org/web/20040407071007if_/http://www.streettrickz.com/news.htm)
+    - 製作中、および Alpha 版の公開が記されている
+
+> Trickolutionz Teaser online!  
+> The first preview for our next movie Trickolutionz can be seen in the Movies section. The other movies will all be temporarily offline untill mid next month.
+> 
+> Working on Trickolutionz  
+> A new movie is coming somewhere next month! You can expect to find a teaser preview at the end of this week. -Yogarine
+
+- Archive.org : 2004-06-08 [StreetTrickz News](https://web.archive.org/web/20040608170336/http://www.streettrickz.com/news.php)
+    - 2004-05-30 時点で「もうすぐアップできる」というニュースあり
+
+> Trickolutionz sampler postponed
+> 
+> The trickolutionz sampler will soon be available on the site but not this month (becouse of Yogarine's vacation to Brasil) so it will be uploaded somewhere in the upcoming week(s)...
+> 
+> 01:21:14 - 05/30/04 - Kjer
+
+- Archive.org : 2005-02-06 [StreetTrickz - Movies](https://web.archive.org/web/20050206191835/http://www.streettrickz.com:80/movies/)
+    - 今回探している Beta 版が掲載され始めた最古のページ
+- Archive.org : 2005-09-09 [StreetTrickz - Movies](https://web.archive.org/web/20050909070558/http://www.streettrickz.com/movies/)
+    - 後の動画説明ページにて「この Beta 版しか残っていなかった」旨が書かれている
+
+> Shot for the most part during training sessions at CIOS in Haarlem, Netherlands. Also contains some footage shot in Almere. Sadly, when this sampler was almost done, a hard drive crash caused all footage to be erased... So this sampler never really got finished and all that is left is this buggy Beta version.
+
+ということで、「Under The Gun」が BGM に使われている、KJER 氏の Trickolutionz をお持ちの方は、ご連絡ください。
+
+
+## 動画 : おとぼけ君 もののけ姫 MAD シリーズ (2007年頃)
+
+「おとぼけ君」という名前の MAD 職人さんが作られた、「もののけ姫」の映像に合わせて、別のジブリ作品などから持ってきた音声を重ねてメチャクチャな展開にしている MAD 動画シリーズ。2007-07-25 に Part 1 がニコ動にアップされ、Part 13 あたりまで公開されていた模様。しかし (当然ではあるが) 権利者削除されてしまっており、現在は製作された全パートを見る術がない。サッと探して見つかったのは以下くらい。
+
+- [Vimeo - MAD](https://vimeo.com/1116660717)
+    - 手元にあった Part 1 の `.3gp` 拡張子だったファイルを再投稿したモノ
+- [Threads - 2025-08-29 18年前に作られたこの映像でまだ笑っている。](https://www.threads.com/share/EWqv2lk41)
+    - カントリーロード MAD の部分。何パート目だったかは不明
+
+当時も大人気で、恐らく保存していた人・手元に残っている人は多いと思う。ただ権利的にも再アップロードされたとて残りづらいため、全パートが揃っていない。
+
+- [MADもののけ姫とは (マッドモノノケヒメとは) 単語記事 - ニコニコ大百科](https://dic.nicovideo.jp/a/mad%E3%82%82%E3%81%AE%E3%81%AE%E3%81%91%E5%A7%AB)
+    - 探しているシリーズに関する解説記事
+- [おとぼけ君とは (オトボケクンとは) 単語記事 - ニコニコ大百科](https://dic.nicovideo.jp/a/%E3%81%8A%E3%81%A8%E3%81%BC%E3%81%91%E5%90%9B)
+    - 作者に関する解説記事
+- [「【MAD】もののけ姫シリーズ」 おとぼけ君さんの公開マイリスト - ニコニコ](https://www.nicovideo.jp/user/1539239/mylist/2105480)
+    - 当時公開されていた動画の残骸 (全て削除済)。Part 13 が存在していたことに言及されているが、話によると Part 17 ぐらいまであったらしい？
+- [MADもののけ姫 カテゴリーの記事一覧 - おとぼけ君のブログ](https://otobokekun.hatenablog.com/archive/category/MAD%E3%82%82%E3%81%AE%E3%81%AE%E3%81%91%E5%A7%AB)
+    - 作者ご本人のブログ。Part 13 投稿を 2007-12-28 に知らせている
+- [Twitter - おとぼけ君さん : 「昔のPCに入ったまま失ってしまっていたMADもののけ姫のファイルが手に入った。 欲しい方はDMまで」](https://x.com/otobokekun/status/1839636510406279277)
+    - 作者ご本人、手元にお持ちだそうなのでもらえるかも？
+
+
+## 音楽 : 「Buddha Bar Cafe Del Mar」的なファイル名だった気がするチルアウト系のアルバム (2006年頃より以前)
+
+*2006年頃*に Chill Out 系の音楽を聴いていた頃に、`Buddha Bar Cafe Del Mar.mp3` みたいな感じの MP3 ファイルをどこかでダウンロードして聴いていた。
+
+- ファイル全体で58分03秒ぐらいの長さだったと思う
+- 1曲目は、以下のようなドラムなしのアンビエントチックな曲だった (音源そのものではなく DAW で打ち込んだイントロ部分の再現)。1曲目はこんな調子で6～8分くらいの長さだったと思う
+    - **[【曲名教えてください】Unknown Chill Out Music Intro - YouTube](https://www.youtube.com/watch?v=cdvedAMyDCk)**
+- 2曲目からは Deep House 系の BPM 124 前後の曲に移った記憶
+- アルバム全体でボーカルや人の声が乗る曲はなかった記憶。よくある歌声が入るアンビエント系ではなく、2曲目以降は Deep House 系に属するような曲調だったと思う
+
+ファイル名に「Cafe Del Mar」や「Buddha Bar」と書かれていたと思うが、両シリーズの CD ではないと思う。「Buddha Bar」シリーズみたいに「東洋っぽさ」も打ち出していなかったので、無関係な Mix に「Buddha Bar Cafe Del Mar」などと名前を付けて配布していたのだと思う。
+
+手がかりは上に載せたアルバム1曲目の再現のみ。自分が聴いたのが2006年か2007年頃だっただけで、Mix アルバムの製作や原曲の製作時期はもっと以前だったものと思われる。*こんな感じの曲を聴いたことがある人は教えてください。*
+
+気になっている情報は以下。
+
+- [Lotus - Soundvision](https://www.discogs.com/release/16432038-Soundvision-Lotus) というアルバムが存在し、1曲目が「Chill Out」で6分2秒、アルバム全体で57分45秒と記憶に近い。ネット上に音源がなく聴いて確かめられていないため、気になっている
+- [Need new music to add to my playlist... Here is my current](https://www.dreamviews.com/lounge/7327-need-new-music-add-my-playlist-here-my-current-print.html) : とある掲示板に 2004-10-27 に投稿された書き込みに、「Buddha Bar Cafe Del Mar」というファイル名の曲を持っている人物がいた様子。ファイル名がデタラメで、自分が聴いた2006年頃より以前からこの名称で出回っていた可能性があるが、「Buddha Bar」「Cafe Del Mar」シリーズそのものの音源ではないと思われるので、検索文字列としてあまり役に立たないところ
+
+
+## テレビ番組 : 1996-01-01 放送「第33回 新春かくし芸大会」で披露された「定岡正二・梅宮アンナのカースタント」
+
+*1996年*の正月に放送された「*第33回* 新春かくし芸大会」で、**定岡正二と梅宮アンナがカースタントを披露していた**のを、また見たい。
+
+- 参考 : [新春かくし芸大会の放送一覧 - Wikipedia](https://ja.wikipedia.org/wiki/%E6%96%B0%E6%98%A5%E3%81%8B%E3%81%8F%E3%81%97%E8%8A%B8%E5%A4%A7%E4%BC%9A%E3%81%AE%E6%94%BE%E9%80%81%E4%B8%80%E8%A6%A7#%E7%AC%AC33%E5%9B%9E)
+    - Wikipedia にも1996年の第33回として記載アリ。カースタントは紅組の2番目に放送された模様
+- 参考 : [第33回新春かくし芸大会 - fns27htv @ Wiki - atwiki（アットウィキ）](https://w.atwiki.jp/fns27htv/pages/101.html)
+    - 当該放送と演目について書かれているページ
+
+大型トレーラートラックのコンテナの下をくぐり、クルマの屋根が削げるカースタントを覚えている。
+
+- 参考 : [大型トラックの下を運転中 #TBT - Fifth Gear - YouTube](https://www.youtube.com/watch?v=cRMEjgVJkgw&t=262s)
+- 参考 : [衝突テスト：大型トラックの下を走行するとどうなる？ | フィフスギア - YouTube](https://www.youtube.com/watch?v=7WZNdyXvx84)
+    - Fifth Gear という海外番組で撮影されたモノだが、コレと同様のカースタントを行っていた
+
+
+## テレビ番組 : YAMAKASI を取材したドキュメンタリー番組 (2001～2002年頃)
+
+日本では *2001-09-22* に、パルクールを題材にした映画「YAMAKASI ヤマカシ」が公開されたのだが、その*映画公開の前後、地上波のどこかのチャンネル*で「YAMAKASI」のチームを取材したドキュメンタリー番組が放送されていたのを見た記憶がある。
+
+順番としては、[映画の予告 CM](https://www.youtube.com/watch?v=UPNclF9A6IQ) を見て YAMAKASI の存在を知り、新聞のテレビ欄を見てドキュメンタリーの放送を見つけ、ビデオテープに録画して見た記憶がある。深夜帯か明け方に放送されていたと思う。自分の家では地上波しか映らなかったので、BS 放送などではない。
+
+放送としては30分だったか1時間だったかそのくらいで、出演者の発言は吹き替えされておらず日本語字幕で放送していたような気がする。
+
+- 参考 : [YAMAKASI - Wikipedia](https://ja.wikipedia.org/wiki/YAMAKASI)
+    - 映画 YAMAKASI に関する情報
+
+なお、2006年にフランスで [Generation Yamakasi](https://www.youtube.com/watch?v=fOYpHLHg6io) というドキュメンタリーが製作されていたモノは情報が豊富にあるのだが、自分が家のテレビで見た時期の記憶と一致しない。2003年の [Jump London](https://www.youtube.com/watch?v=l8fSXGP9wvQ) よりも以前にその放送を見たことは確かなので、2001年か2002年の民放だったはず。
+
+映画の撮影舞台裏の様子ではなく、普段のパルクール練習を撮影していたように記憶しているので、[Making of Yamakasi 2001](https://www.youtube.com/watch?v=oBEEeVyhPZM) という動画とはちょっと違いそう。ただ、撮影時期や映像の雰囲気は近いと思われる。
